@@ -1,0 +1,12 @@
+{
+  "name": "drakz-wa-checker",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node checker.mjs"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.16",
+    "pino": "^9.5.0"
+  }
+}
